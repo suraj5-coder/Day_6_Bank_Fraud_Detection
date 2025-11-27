@@ -1,0 +1,57 @@
+[
+    {
+        "userName": "John",
+        "securityIdentifier": "12345",
+        "cardEnding": "4242",
+        "transactionName": "ABC Industry",
+        "transactionAmount": "$450.00",
+        "transactionTime": "2:30 AM EST",
+        "transactionSource": "alibaba.com",
+        "case_status": "confirmed_fraud",
+        "notes": "User denied the transaction of $450.00 at ABC Industry (alibaba.com)."
+    },
+    {
+        "userName": "Suraj",
+        "securityIdentifier": "78945",
+        "cardEnding": "51641",
+        "transactionName": "Unknown Crypto Exchange",
+        "transactionAmount": "$2,100.00",
+        "transactionTime": "4:15 AM PST",
+        "transactionSource": "online_transfer",
+        "case_status": "pending_review",
+        "notes": "pending review."
+    },
+    {
+        "userName": "Raman",
+        "securityIdentifier": "998187",
+        "cardEnding": "69874",
+        "transactionName": "Unknown Crypto Exchange",
+        "transactionAmount": "$7,125.00",
+        "transactionTime": "4:20 AM PST",
+        "transactionSource": "online_transfer",
+        "case_status": "pending_review",
+        "notes": "Automated flag: Unusual location."
+    },
+    {
+        "userName": "Rajesh",
+        "securityIdentifier": "919887",
+        "cardEnding": "23654",
+        "transactionName": "Unknown Crypto Exchange",
+        "transactionAmount": "$880.00",
+        "transactionTime": "5:15 AM PST",
+        "transactionSource": "online_transfer",
+        "case_status": "pending_review",
+        "notes": "Automated flag: Unusual location."
+    }, 
+    {
+        "userName": "pavan",
+        "securityIdentifier": "998871",
+        "cardEnding": "125632",
+        "transactionName": "Telecaller Fraud",
+        "transactionAmount": "$1,000.00",
+        "transactionTime": "6:32 PM PST",
+        "transactionSource": "online_transfer",
+        "case_status": "pending_review",
+        "notes": "Automated flag: Unusual location."
+    }
+]
